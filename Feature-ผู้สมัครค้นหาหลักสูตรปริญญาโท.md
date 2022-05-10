@@ -22,12 +22,16 @@
 * UI Design
 * Coding - Nuxt.js
 * Testing - Jest
+> * Unit Testing ทดสอบการทำงานในส่วนเล็ก ๆ เช่น การทดสอบแสดงผล Component ต่าง ๆ ภายในหน้าเว็บ
+> * Component Testing ทดสอบการทำงานในส่วนที่เป็นรอยต่อ โดยมีการ Render หน้าเว็บและเรียก API โดยใช้ Mockup API
 * Deployment - Docker
 
 ### Backend
 * API Design
 * Coding - Node.js
 * Testing - Mocha, Supertest
+> * Unit Testing ทดสอบการทำงานในส่วนเล็ก ๆ เช่น การทดสอบการดึงข้อมูลจาก Mockup Database
+> * Component Testing ทดสอบการทำงานในส่วนที่เป็นรอยต่อ โดยมีการเรียก API ด้วย Supertest และดึงข้อมูลจาก Mockup Database
 * Deployment - Docker
 
 ### Database
