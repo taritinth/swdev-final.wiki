@@ -55,5 +55,25 @@
 > * Unit Testing ทดสอบการทำงานในส่วนเล็ก ๆ เช่น การทดสอบการดึงข้อมูลจาก Mockup Database
 > * Component Testing ทดสอบการทำงานในส่วนที่เป็นรอยต่อ โดยมีการเรียก API ด้วย Supertest และดึงข้อมูลจาก Mockup Database
 
+## Run My Project
+
+### Frontend
+```
+git clone https://github.com/taritinth/swdev-final.git
+
+cd frontend
+
+npm run dev
+```
+### Backend
+```
+git clone https://github.com/taritinth/swdev-final.git
+
+cd backend
+
+npm run dev
+```
+
+***
 
 [**Back to top**](#Flow-ผู้สมัครค้นหาหลักสูตรปริญญาโท)
