@@ -30,7 +30,7 @@
 * Testing - Mocha, Supertest
 * Deployment - Docker
 
-### Backend
+### Database
 * MongoDB
 
 [**Back to top**](#Flow-ผู้สมัครค้นหาหลักสูตรปริญญาโท)
