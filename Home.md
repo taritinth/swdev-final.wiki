@@ -1,1 +1,1 @@
-Welcome to the swdev-final wiki!
+* [**Feature-ผู้สมัครค้นหาหลักสูตรปริญญาโท**](https://github.com/taritinth/swdev-final/wiki/Feature-ผู้สมัครค้นหาหลักสูตรปริญญาโท)
