@@ -3,6 +3,7 @@
 * [**User Flow**](#User-Flow)
 * [**UI Flow**](#UI-Flow)
 * [**Acceptance Test**](#Acceptance-Test)
+* [**UI Flow**](#Testing)
 
 ## User Flow
 1. เมื่อผู้ใช้งาน เข้าสู่ Flow นี้จะมาอยู่ที่หน้า `Master Explore Page` หรือ หน้าค้นหาหลักสูตรปริญญาโท
@@ -22,16 +23,12 @@
 * UI Design
 * Coding - Nuxt.js
 * Testing - Jest
-> * Unit Testing ทดสอบการทำงานในส่วนเล็ก ๆ เช่น การทดสอบแสดงผล Component ต่าง ๆ ภายในหน้าเว็บ
-> * Component Testing ทดสอบการทำงานในส่วนที่เป็นรอยต่อ โดยมีการ Render หน้าเว็บและเรียก API โดยใช้ Mockup API
 * Deployment - Docker
 
 ### Backend
 * API Design
 * Coding - Node.js
 * Testing - Mocha, Supertest
-> * Unit Testing ทดสอบการทำงานในส่วนเล็ก ๆ เช่น การทดสอบการดึงข้อมูลจาก Mockup Database
-> * Component Testing ทดสอบการทำงานในส่วนที่เป็นรอยต่อ โดยมีการเรียก API ด้วย Supertest และดึงข้อมูลจาก Mockup Database
 * Deployment - Docker
 
 ### Database
@@ -42,5 +39,17 @@
 > * Program (โครงการ)
 > * Syllabus (หลักสูตร)
 > * Annoucement (ประกาศรับสมัคร)
+
+## Testing
+### Frontend
+* Testing - Jest
+> * Unit Testing ทดสอบการทำงานในส่วนเล็ก ๆ เช่น การทดสอบแสดงผล Component ต่าง ๆ ภายในหน้าเว็บ
+> * Component Testing ทดสอบการทำงานในส่วนที่เป็นรอยต่อ โดยมีการ Render หน้าเว็บและเรียก API โดยใช้ Mockup API
+
+### Backend
+* Testing - Mocha, Supertest
+> * Unit Testing ทดสอบการทำงานในส่วนเล็ก ๆ เช่น การทดสอบการดึงข้อมูลจาก Mockup Database
+> * Component Testing ทดสอบการทำงานในส่วนที่เป็นรอยต่อ โดยมีการเรียก API ด้วย Supertest และดึงข้อมูลจาก Mockup Database
+
 
 [**Back to top**](#Flow-ผู้สมัครค้นหาหลักสูตรปริญญาโท)
