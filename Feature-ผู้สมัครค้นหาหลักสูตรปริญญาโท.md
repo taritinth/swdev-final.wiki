@@ -32,5 +32,11 @@
 
 ### Database
 * MongoDB
+> แอปพลิเคชัน Admission เลือกใช้ MondoDB เป็น Database ซึ่งมีภาพรวม Database Collection ดังนี้
+> * Faculty (คณะ)
+> * ApplicationRound (รอบการสมัคร)
+> * Program (โครงการ)
+> * Syllabus (หลักสูตร)
+> * Annoucement (ประกาศรับสมัคร)
 
 [**Back to top**](#Flow-ผู้สมัครค้นหาหลักสูตรปริญญาโท)
